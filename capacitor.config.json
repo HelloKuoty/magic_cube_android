@@ -1,0 +1,9 @@
+{
+  "appId": "com.magiccube.practice",
+  "appName": "魔方公式练习",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#0f1115"
+  },
+  "backgroundColor": "#0f1115"
+}
